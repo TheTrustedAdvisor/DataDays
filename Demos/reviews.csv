@@ -1,0 +1,43 @@
+review_id,review_date,product,city,country,rating,channel,review_text
+R1021,2026-09-05,Cozy Sleeping Bag,boston,US,5,store,"Customer support replaced my Cozy Sleeping Bag in two days, no questions asked."
+R1018,2026-09-18,Glacier Water Bottle,Austin,US,2,web,Shipped to the wrong address twice. The Glacier Water Bottle itself is fine.
+R1032,2026-09-18,Glacier Water Bottle,DENVER,US,1,app,Price went up by 20 dollars the day after I added it to my cart.
+R1052,10/02/2026,Trail Tent 2P,Barcelona,ES,4,web,Arrived two days early and well packed.
+R1054,2026-09-03,Beam Headlamp,São Paulo,BR,5,web,Delivery was quick and the box was in perfect condition.
+R1032,2026-09-18,Glacier Water Bottle,DENVER,US,1,app,Price went up by 20 dollars the day after I added it to my cart.
+R1030,10/14/2026,Trail Tent 2P,Rio de Janeiro,BR,5/5,web,A Trail Tent 2P chegou com defeito e ninguém do suporte me respondeu.
+R1043,2026-11-23,Beam Headlamp,Denver,US,five,web,Best purchase this year. The Beam Headlamp feels premium and works perfectly.
+R1003,2026-11-27,Ridge Hiking Boots,Rio de Janeiro,BR,1,app,A entrega demorou três semanas. Muito frustrante.
+R1045,2026-10-20,Ridge Hiking Boots,Seattle,US,4,app,The Ridge Hiking Boots is great but delivery was a disaster and support ignored me.
+R1005,09/18/2026,Cozy Sleeping Bag,Curitiba,BR,5,app,"Ordered on Monday, the Cozy Sleeping Bag was at my door on Wednesday. Impressive."
+R1058,09/08/2026,Beam Headlamp, Curitiba  ,BR,3,web,Bought the Beam Headlamp as a gift. No idea if they liked it.
+R1027,2026-09-17,Summit Backpack 40L,Austin,US,4,store,The Summit Backpack 40L is excellent. Solid build and it held up on a three-day trip.
+R1007,2026-10-27,Beam Headlamp,Curitiba,BR,4,web,Preço justo e o produto é ótimo. Compraria de novo.
+R1031,09/13/2026,Cozy Sleeping Bag,madrid,ES,2,web,Delivery took almost three weeks and nobody could tell me where the package was.
+R1040,09/28/2026,Beam Headlamp,BOSTON,US,1,store,The battery in the Beam Headlamp barely lasts an evening.
+R1011,2026-10-08,Glacier Water Bottle,Rio de Janeiro,BR,1,app,"Disappointed. The Glacier Water Bottle leaks in light rain, which defeats the purpose."
+R1025,2026-11-18,Trail Tent 2P,São Paulo,BR,1,store,A caixa chegou amassada e a Trail Tent 2P veio arranhada.
+R1037,2026-09-07,Glacier Water Bottle, Barcelona  ,ES,2,app,"Five stars for the Glacier Water Bottle, zero stars for the courier who threw it over my fence."
+R1060,2026-10-11,Trail Tent 2P,Denver,US,4,app,   
+R1016,10/01/2026,Glacier Water Bottle,BOGOTÁ,CO, 2 ,app,La Glacier Water Bottle llegó rota y el servicio al cliente nunca respondió.
+R1061,10/12/2026,Cozy Sleeping Bag,Denver,US,,web,
+R1022,2026-11-14,Ridge Hiking Boots,Boston,US,1,web,The zipper on my Ridge Hiking Boots jammed on the first night.
+R1015,2026-11-11,Cozy Sleeping Bag,barcelona,ES,4,store,The chat agent was patient and solved my sizing question in minutes.
+R1020,2026-11-03,Glacier Water Bottle,Denver,US,4,web,Comfortable from day one. The Glacier Water Bottle needed no breaking in at all.
+R1056,N/A,Ridge Hiking Boots,AUSTIN,US,4,store,"Really impressed with the Ridge Hiking Boots. Light, sturdy and exactly as described."
+R1048,11/27/2026,Beam Headlamp,buenos aires,AR,5,web,"Excelente calidad, la Beam Headlamp aguantó una semana entera en la montaña."
+R1031,09/13/2026,Cozy Sleeping Bag,madrid,ES,2,web,Delivery took almost three weeks and nobody could tell me where the package was.
+R1002,2026-09-28,Cozy Sleeping Bag,seattle,US,4,web,Great value. Half the price of the big brands and just as good.
+R1023,2026-10-22,Beam Headlamp, Barcelona  ,ES,4,store,It's fine. Does the job. Nothing special about the Beam Headlamp.
+R1026,2026-11-21,Beam Headlamp,seattle,US,4,app,Got the Beam Headlamp on sale and it was a steal.
+R1035,2026-09-28,Summit Backpack 40L,Guadalajara,MX,1,web,Strap on the Summit Backpack 40L snapped within a week. Poor stitching.
+R1034,2026-09-03,Ridge Hiking Boots,Boston,US,1,app,Way overpriced. You can find the same Ridge Hiking Boots for 40 percent less elsewhere.
+R1022,2026-11-14,Ridge Hiking Boots,Boston,US,1,web,The zipper on my Ridge Hiking Boots jammed on the first night.
+R1012,2026-09-28,Beam Headlamp,Bogotá,CO,4,app,"Me encanta la Beam Headlamp, ligera y resistente. La recomiendo."
+R1050,2026-10-20,Beam Headlamp,Rio de Janeiro,BR,4.0,store,O atendimento foi rápido e resolveram minha troca em dois dias.
+R1017,2026-11-04,Cozy Sleeping Bag, São Paulo  ,BR,5,app,The Cozy Sleeping Bag kept me warm and dry through a rainy weekend. Would buy again.
+R1044,11/21/2026,Summit Backpack 40L,Ciudad de México,MX,1,web,Shipping cost more than the Summit Backpack 40L. Not worth it.
+R1045,2026-10-20,Ridge Hiking Boots,Seattle,US,4,app,The Ridge Hiking Boots is great but delivery was a disaster and support ignored me.
+R1007,2026-10-27,Beam Headlamp,Curitiba,BR,4,web,Preço justo e o produto é ótimo. Compraria de novo.
+R1051,2026-11-16,Cozy Sleeping Bag,Austin,US,3 stars,store,The Cozy Sleeping Bag broke after two uses. The seam split along the side.
+R1013,2026-11-03,Summit Backpack 40L,Barcelona,ES,5,web,Returned the wrong size and the refund hit my account the same week. Great service.
