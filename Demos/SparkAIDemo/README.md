@@ -1,7 +1,9 @@
 # Spark in Fabric demo kit
 **AI @Work · Let's Build Something · From Raw Data to AI-Ready: Spark in Fabric**
 
-Everything a presenter needs to run the live demo in any tenant, in EN, PT or ES. The data, code, table and column names stay in English for every language version. Translate the talk track, the chat questions and the `generate_response` prompts.
+Everything you need to run the live demo in any tenant, in EN, PT or ES. The data, code, table and column names stay in English for every language version. Translate the talk track, the chat questions and the `generate_response` prompts.
+
+This is what you'll need to recreate what the presenters demonstrated in their session!
 
 ## What's in the kit
 
