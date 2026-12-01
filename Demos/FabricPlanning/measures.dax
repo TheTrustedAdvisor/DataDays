@@ -1,0 +1,20 @@
+// Add these measures to the "Contoso Planning" semantic model (Model view > New measure).
+// Table names assume the Delta tables created by the setup notebook.
+
+Actuals          = SUM ( fact_sales[revenue] )
+Actual COGS      = SUM ( fact_sales[cogs] )
+Gross Margin     = [Actuals] - [Actual COGS]
+Gross Margin %   = DIVIDE ( [Gross Margin], [Actuals] )
+Budget           = SUM ( fact_budget_2026[budget_revenue] )
+Budget COGS      = SUM ( fact_budget_2026[budget_cogs] )
+Variance         = [Actuals] - [Budget]
+Variance %       = DIVIDE ( [Variance], [Budget] )
+Units            = SUM ( fact_sales[units] )
+
+// Relationships (Model view, single direction, many-to-one):
+// fact_sales[month_start]       -> dim_month[month_start]
+// fact_sales[region_id]         -> dim_region[region_id]
+// fact_sales[category_id]       -> dim_category[category_id]
+// fact_budget_2026[month_start] -> dim_month[month_start]
+// fact_budget_2026[region_id]   -> dim_region[region_id]
+// fact_budget_2026[category_id] -> dim_category[category_id]
